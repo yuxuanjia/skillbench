@@ -1,0 +1,29 @@
+skill	en	zh
+academic-figure-review	Investigate why the units on the y-axis disagree with the caption and the source table.	图 2 标注的样本量与正文不符，帮我核对图注和原始表格。
+app-privacy-auditor	Compare the analytics SDK's actual data collection to the disclosures users see.	应用发出了设备标识，但商店没有披露这项数据流，请找出缺口。
+app-release-review	The extension and main binary report different versions. Check submission readiness.	主程序已升到 2.4，分享扩展还停在 2.3，上架前还有什么要改？
+app-screenshot-builder	Frame this iPhone screenshot for a portrait store image with a headline above it.	把界面截图和宣传标题排成一张竖版商店海报。
+app-store-localization	Adapt these store strings for German without losing the %@ placeholder.	将商店文案本地化到日语，保留占位符并检查字数。
+app-to-promo	Storyboard a silent clip showing how someone uses this app to export a file.	用三张应用界面图设计一支展示导出流程的静音宣传短片。
+chart-data-audit	Find gaps in these digitized points and compute reconstruction error against reference values.	这条提取出的折线有哪些漏点？请用参考值算误差。
+interview-coding	Mask the names in these interview excerpts and tag responses with my codebook.	将访谈里的个人标识替换掉，按编码词典做初步归类。
+ios-performance-audit	Count frames that miss the 120 Hz budget and give p95 latency on iPhone.	分析滑动列表的帧耗时，数出超出 60Hz 预算的帧。
+pdf-table-extractor	Extract ruled tables from pages 7–12 of the attached PDF, keeping page numbers.	逐页导出 PDF 中带边框的表，保留页码。
+prd-to-test-cases	Write observable acceptance tests for each numbered product requirement.	为每一条产品需求写验收步骤和预期结果。
+product-feedback-clustering	Group overlapping complaints in these 30 anonymous feature requests.	将应用商店里重复的用户反馈分组，保留无法归类的意见。
+release-regression-planner	Select regression tests based on this list of changed file paths.	根据这次改动的文件路径挑选回归用例。
+research-reproducibility	Record the environment and check which input hashes differ between these two reruns.	同一个实验两次跑出的结果不一样，比对环境和文件指纹。
+reviewer-response	Draft a point-by-point rebuttal and flag reviewer comments still missing a response.	给审稿人的意见逐条写回复，标出还没修改的部分。
+script-to-blocking	Draw overhead diagrams showing where the performers stand after each entrance.	根据演员进出场提示画一张舞台走位俯视图。
+spatial-asset-auditor	Estimate texture memory and flag duplicate images in this scene.	同一贴图引用了三次，请估算纹理占用并核对重复资源。
+stage-camera-director	At what speed does the camera travel between my two rehearsal marks?	镜头从舞台左侧移到后场的机位，估一下运镜速度。
+stage-design-to-3d	Build a navigable Three.js set from this scenography sketch.	参考这张舞美草图搭一个能在浏览器里走动的三维场景。
+stage-lighting-designer	Check whether two fades on the same lighting group overlap.	看一下两条灯光渐变是不是在同一组灯上重叠了。
+statistical-results-checker	A table reports 17 of 32 as 57%. Check denominators and rounding.	表里的分子分母和百分比能对上吗？按一位小数核算。
+storyboard-to-remotion	Turn these shot durations into a frame-accurate Remotion sequence.	把分镜的秒数换成 24 帧每秒的连续帧区间。
+survey-data-cleaner	Reverse score the specified items and flag out-of-range survey responses.	反向题重新计分，保留问卷空值并标出量表越界项。
+swiftui-accessibility-audit	Check whether VoiceOver can describe icon-only SwiftUI buttons.	帮我检查 SwiftUI 的图标按钮有没有无障碍标签。
+theatre-cue-sheet	Combine audio, fly and light cues into one running order with standby times.	把灯光、音响和布景的执行提示按时间合并，另列提前准备时刻。
+none	Find the next flight from Nice to Oslo.	预订一张下周的火车票。
+none	Write a sonnet about moonlight.	用月光这个意象写一首诗。
+none	Calculate the area of a circle of radius seven.	求半径为七的圆的面积。

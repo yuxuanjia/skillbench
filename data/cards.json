@@ -1,0 +1,102 @@
+{
+  "academic-figure-review": [
+    "Cross-check figures, captions and reported values against source tables. Use for academic figure review.",
+    "对照图、图注和数据，核查单位、样本量与结论。"
+  ],
+  "app-privacy-auditor": [
+    "Compare observed data flows with stated privacy practices. Use for App Privacy Auditor tasks.",
+    "输入经过核实的数据流清单与披露清单，按数据类别和用途列出差异。请勿上传用户记录。"
+  ],
+  "app-release-review": [
+    "Review iOS release materials for inconsistent app and extension versions, incomplete localized store listings and unsupported product claims. Use before submitting an app update or preparing a review handoff.",
+    "核查主应用与扩展的版本、商店字段和功能证据。"
+  ],
+  "app-screenshot-builder": [
+    "Compose a store graphic from an actual screen and a short headline. Use for app screenshot builder.",
+    "将真实界面与短标题排成等比例商店展示图。"
+  ],
+  "app-store-localization": [
+    "Adapt store copy across locales and check placeholders and length budgets. Use for app store localization.",
+    "适配不同地区的商店文案，检查占位符与自定字数预算。"
+  ],
+  "app-to-promo": [
+    "Turn app screenshots and verified interactions into a silent product demo storyboard, shot timeline or requested video implementation. Use when demonstrating a real feature in a short promo.",
+    "围绕一个操作设计静音短片，标出镜头、手势和字幕。"
+  ],
+  "chart-data-audit": [
+    "Audit recovered chart data for gaps, off-grid samples and reconstruction errors against optional ground truth. Use after digitization or when reviewing a CSV for a paper.",
+    "定位曲线缺口，在有参考值时计算误差。"
+  ],
+  "interview-coding": [
+    "Redact listed identifiers and suggest qualitative codes. Use for Interview Coding tasks.",
+    "提供已获准分析的访谈片段、需替换的标识符和编码词典。脚本只替换清单中的文本，公开前仍需人工复核。"
+  ],
+  "ios-performance-audit": [
+    "Summarize frame times and count missed frame budgets. Use for iOS Performance Audit tasks.",
+    "提供同设备同场景的帧耗时列表和目标刷新率，比较中位数与第95百分位耗时。"
+  ],
+  "pdf-table-extractor": [
+    "Extract ruled PDF tables with page and table identifiers. Use for PDF Table Extractor tasks.",
+    "按页提取带边框的文本表格。无表格的页面也会记录，扫描件需另做 OCR。"
+  ],
+  "prd-to-test-cases": [
+    "Translate product requirements into observable acceptance tests and check traceability from requirement IDs to test cases. Use for product QA planning before a release.",
+    "将需求映射到操作步骤、预期结果与覆盖表。"
+  ],
+  "product-feedback-clustering": [
+    "Group similar feedback with character bigram overlap. Use for Product Feedback Clustering tasks.",
+    "提供匿名反馈与相似度阈值，检查相似文本分组和未归类意见。只适合小批量初筛。"
+  ],
+  "release-regression-planner": [
+    "Map changed paths to regression tests and uncovered files. Use for Release Regression Planner tasks.",
+    "提供变更路径与模块测试规则。汇总相关用例，并保留没有规则覆盖的文件。"
+  ],
+  "research-reproducibility": [
+    "Record file hashes, the execution environment and differences between runs. Use for research reproducibility.",
+    "记录输入文件指纹、运行环境与复现实验的差异。"
+  ],
+  "reviewer-response": [
+    "Draft point-by-point responses to peer reviewers and check coverage against the decision letter and manuscript changes. Use for journal revisions and rebuttal audits.",
+    "拆分复合意见，追踪每条回复和修订证据。"
+  ],
+  "script-to-blocking": [
+    "Turn a scene or rehearsal notes into a cue sheet and printable overhead SVG of performer movement. Use for theatre blocking, rehearsal revisions and continuity checks.",
+    "把动作提示转成排练走位表和舞台俯视图。"
+  ],
+  "spatial-asset-auditor": [
+    "Estimate texture budgets and flag duplicate asset content. Use for Spatial Asset Auditor tasks.",
+    "提供纹理宽高、文件摘要和预算。按 RGBA8 估算基础纹理大小，区分重复引用和真正分配的显存。"
+  ],
+  "stage-camera-director": [
+    "Plan camera moves and measure travel speed between stage marks. Use for Stage Camera Director tasks.",
+    "按时间提供三维机位坐标，单位为秒和米。脚本估算两点间直线速度，视线遮挡需另行检查。"
+  ],
+  "stage-design-to-3d": [
+    "Convert a stage reference or scenography brief into a navigable Three.js scene, spatial breakdown or camera study. Use for theatrical staging and viewpoint analysis.",
+    "从参考图拆出景片、通道和机位，搭建可走动的舞台。"
+  ],
+  "stage-lighting-designer": [
+    "Design lighting cues and flag overlapping fades within each group. Use for stage lighting designer.",
+    "按戏剧情境编排灯光变化，检查同组灯的渐变是否重叠。"
+  ],
+  "statistical-results-checker": [
+    "Check denominators, rounded percentages and interval bounds. Use for Statistical Results Checker tasks.",
+    "提供人数、总数、百分比精度与区间上下限。重新计算并列出不一致的表格行。"
+  ],
+  "storyboard-to-remotion": [
+    "Convert shot durations into a frame plan and a Remotion title-card preview. Use for storyboard to remotion.",
+    "把镜头时长换算为连续帧区间，生成可预览的字幕样片。"
+  ],
+  "survey-data-cleaner": [
+    "Validate survey scales and reverse specified items. Use for Survey Data Cleaner tasks.",
+    "给定量表上下限、反向题编号和答卷。保留空值，标记越界数据和重复编号，不擅自删行。"
+  ],
+  "swiftui-accessibility-audit": [
+    "Flag SwiftUI controls for manual accessibility testing. Use for SwiftUI Accessibility Audit tasks.",
+    "提供 SwiftUI 片段。检查仅图标按钮和固定字体线索，最后用 VoiceOver 与大字号实测。"
+  ],
+  "theatre-cue-sheet": [
+    "Merge lighting, sound and scenery cues into a running order. Use for Theatre Cue Sheet tasks.",
+    "提供编号、部门、触发台词、相对秒数和准备时长。按执行时间排序，将提前准备提示与正式执行提示分开。"
+  ]
+}

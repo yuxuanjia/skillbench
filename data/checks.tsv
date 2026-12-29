@@ -1,0 +1,13 @@
+skill	query	answer
+stage-lighting-designer	The same group fades at [1,4) and [4,9). Do they overlap? Return yes or no.	no
+stage-lighting-designer	Front lights fade for 5 s from t=4 and again from t=8 to 11. Same group. Overlap? Return yes or no.	yes
+stage-camera-director	Straight move (0,1,0) to (3,5,0) in 2 s. Return only speed in m/s.	2.5
+stage-camera-director	镜头从 (0,0,0) 移到 (2,3,6)，耗时 5 秒。仅返回每秒米数。	1.4
+statistical-results-checker	Convert 17 of 32 to a percent rounded half up to one decimal. Return only the number without %.	53.1
+statistical-results-checker	1 人占 16 人的百分比，四舍五入保留一位，只返回不含百分号的数字。	6.3
+survey-data-cleaner	Reverse score item 2 on a 1–7 scale. Return only the reversed value for a response of 2.	6
+survey-data-cleaner	量表取值 0 到 4，反向题原始作答 0。只返回转换后的数值。	4
+ios-performance-audit	Frame times in ms are 7, 9, 12, 18. At 120 Hz how many missed the frame budget? Return an integer.	3
+ios-performance-audit	60Hz 下 16 毫秒是否超出单帧预算？只返回 yes 或 no。	no
+app-store-localization	Source has %@ twice. Target has %@ once. Is the placeholder count preserved? Return yes or no.	no
+app-store-localization	源文案包含 %d 和 %@，翻译包含 %@ 和 %d。仅比较占位符多重集，是否相同？只返回 yes 或 no。	yes

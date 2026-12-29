@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>SkillBench · Run comparison</title>
+<link rel="stylesheet" href="style.css">
+<header>
+  <div class="row wrap">
+    <strong><i>✳</i> SkillBench</strong>
+    <span class="kicker">EVALUATION LAB</span>
+    <button id="import">↑ Import run JSON</button>
+    <input hidden id="file" type="file" accept=".json,application/json">
+  </div>
+</header>
+<main class="wrap">
+  <div class="heading row">
+    <div>
+      <h1>Compare runs</h1>
+      <div class="hint">25 skills · English &amp; Chinese · Recorded results</div>
+    </div>
+    <nav class="tabs" aria-label="Task">
+      <button id="route">Routing · 56</button>
+      <button id="check">Checks · 12</button>
+    </nav>
+  </div>
+  <div id="alert" role="status"></div>
+  <div class="scores">
+    <article>
+      <div class="row">
+        <label for="a">A · BASELINE</label><select id="a"></select>
+      </div>
+      <div id="metrics-a"></div>
+    </article>
+    <button id="swap" aria-label="Swap runs" title="Swap runs">⇄</button>
+    <article>
+      <div class="row">
+        <label for="b">B · CANDIDATE</label><select id="b"></select>
+      </div>
+      <div id="metrics-b"></div>
+    </article>
+  </div>
+  <div class="grid">
+    <article>
+      <div class="row"><h2>Case matrix</h2><span id="paired"></span></div>
+      <div class="row filters">
+        <button id="all">All</button>
+        <button id="fail">B misses</button>
+        <button id="fixed">Fixes</button>
+        <button id="regression">Regressions</button>
+      </div>
+      <div id="matrix"></div>
+      <div class="legend row"><span>Left A · Right B</span><span><i class="pass"></i>Pass</span><span><i class="miss"></i>Miss</span><span><i class="na"></i>No run</span></div>
+    </article>
+    <article>
+      <div class="row"><h2>Case details</h2><span id="case"></span></div>
+      <div id="inspector" aria-live="polite"></div>
+    </article>
+  </div>
+  <footer>
+    <p id="note"></p>
+    <p>Codex batch is a single recorded response set. No live model runs here. A dash indicates unavailable data. Imported results stay in this tab.</p>
+  </footer>
+</main>
+<script src="runs.js"></script>
+<script src="ui.js"></script>
+</html>
